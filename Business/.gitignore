@@ -1,0 +1,19 @@
+# Generated output files
+*.db
+*.html
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+
+# IDE-specific files
+.idea/
+.vscode/
